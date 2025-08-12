@@ -1,0 +1,2 @@
+# myfirstrepository
+yapay zeka hackathon
